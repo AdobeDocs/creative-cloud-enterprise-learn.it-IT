@@ -35,4 +35,4 @@ ht-degree: 0%
 
 Potenziare le e-mail con l&#39;animazione stop-action con Adobe [!DNL Stock] e Photoshop.
 
->[!VIDEO](https://video.tv.adobe.com/v/331838?hidetitle=true)
+>[!VIDEO](https://video.tv.adobe.com/v/3509481?captions=ita&hidetitle=true)

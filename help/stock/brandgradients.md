@@ -30,4 +30,4 @@ ht-degree: 0%
 
 Inserimento di animazioni negli elementi grafici del notiziario con vettori modificabili per l&#39;Adobe [!DNL Stock].
 
->[!VIDEO](https://video.tv.adobe.com/v/331809?hidetitle=true)
+>[!VIDEO](https://video.tv.adobe.com/v/3509409?captions=ita&hidetitle=true)

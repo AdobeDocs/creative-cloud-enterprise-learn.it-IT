@@ -35,4 +35,4 @@ ht-degree: 0%
 
 Progetta e visualizza le progettazioni personalizzate con modelli di packaging realistici dall&#39;Adobe [!DNL Stock].
 
->[!VIDEO](https://video.tv.adobe.com/v/331823?hidetitle=true)
+>[!VIDEO](https://video.tv.adobe.com/v/3509346?captions=ita&hidetitle=true)

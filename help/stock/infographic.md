@@ -30,4 +30,4 @@ ht-degree: 0%
 
 Combina una serie di risorse dall&#39;Adobe [!DNL Stock] per comunicare le linee guida sotto forma di infografiche visivamente coinvolgenti.
 
->[!VIDEO](https://video.tv.adobe.com/v/331811?hidetitle=true)
+>[!VIDEO](https://video.tv.adobe.com/v/3509507?captions=ita&hidetitle=true)
