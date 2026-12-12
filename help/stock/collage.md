@@ -32,4 +32,4 @@ ht-degree: 0%
 
 Create poster che attirino l&#39;attenzione. Trova le immagini pertinenti in Adobe [!DNL Stock] e progetta un collage in Adobe Illustrator che presenta un effetto 3D accattivante.
 
->[!VIDEO](https://video.tv.adobe.com/v/331805?hidetitle=true)
+>[!VIDEO](https://video.tv.adobe.com/v/3509292?captions=ita&hidetitle=true)

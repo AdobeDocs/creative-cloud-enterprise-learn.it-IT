@@ -32,4 +32,4 @@ ht-degree: 0%
 
 Personalizza la grafica vettoriale dall&#39;Adobe [!DNL Stock] per creare un&#39;animazione dello schermo di caricamento per un&#39;app per dispositivi mobili.
 
->[!VIDEO](https://video.tv.adobe.com/v/331814?hidetitle=true)
+>[!VIDEO](https://video.tv.adobe.com/v/3509436?captions=ita&hidetitle=true)

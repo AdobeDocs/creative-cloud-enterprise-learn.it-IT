@@ -30,4 +30,4 @@ ht-degree: 0%
 
 Utilizza le potenzialità di interattività, animazione e grafica modificabile di [!DNL Stock] per presentare le informazioni finanziarie in modo visivo.
 
->[!VIDEO](https://video.tv.adobe.com/v/331832?hidetitle=true)
+>[!VIDEO](https://video.tv.adobe.com/v/3509518?captions=ita&hidetitle=true)

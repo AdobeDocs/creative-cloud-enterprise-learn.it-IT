@@ -30,4 +30,4 @@ ht-degree: 0%
 
 Riunisci due straordinarie foto di [!DNL Stock] Adobe per attirare utenti nei tuoi post social.
 
->[!VIDEO](https://video.tv.adobe.com/v/331836?hidetitle=true)
+>[!VIDEO](https://video.tv.adobe.com/v/3509463?captions=ita&hidetitle=true)

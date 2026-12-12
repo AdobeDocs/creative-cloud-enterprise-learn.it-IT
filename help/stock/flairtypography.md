@@ -30,4 +30,4 @@ ht-degree: 0%
 
 Dai vita al tuo testo con elementi dall&#39;Adobe [!DNL Stock] e stili di animazione di After Effects.
 
->[!VIDEO](https://video.tv.adobe.com/v/331807?hidetitle=true)
+>[!VIDEO](https://video.tv.adobe.com/v/3509301?captions=ita&hidetitle=true)
